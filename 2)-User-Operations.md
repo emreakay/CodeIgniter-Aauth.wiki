@@ -15,8 +15,20 @@ Clears all sessions of current user
 ```php
 $this->aauth->logout()
 ```
+
+### login_fast($user_id)
+logins by using only user_id 
+```php
+$this->aauth->login_fast(1)
+```
+### is_loggedin()
+checks if user logged in, returns true or false
+```php
+$this->aauth->is_loggedin()
+```
+
 ### control($perm_par = false)
-It is a special function which control if a current user has permission (described below) for given permisiion rule to see page.
+It is a special function which control if a current user has permission (You must see Permissions)for given permission rule to see page.
 $perm_parm can be id or name of rule.
 If user doesn't have permission, it stops the execution and shows a message (can be changed from config file)
 If user has permission, it updates user's last activity date-time
@@ -34,16 +46,6 @@ to control 'bla' permission
 $this->aauth->control('bla')
 ```
 
-### login_fast($user_id)
-logins by using only user_id 
-```php
-$this->aauth->login_fast(1)
-```
-### is_loggedin()
-checks if user logged in, returns true or false
-```php
-$this->aauth->is_loggedin()
-```
 ### create_user($email, $pass, $name='') 
 creates user, it also send vertificaton e-mail if verification is set as true from Aauth config file. (Default is false)
 ```php
@@ -62,9 +64,30 @@ verifies user
 
 ### reset_login_attempts($user_id)
 Limits login attempt. People can do 10 login attempts per minute by default.  
-it can be changed from config file by changing``
-'try' => 10,
-`` line
+it can be changed from config file by changing ``'try' => 10,``  line
 
 You can also deactivate this by changing that line to true
 ``'dos_protection' => true,`` 
+
+### ban_user($user_id)
+bans user
+
+### unlock_user($user_id)
+unlock the banned user
+
+### delete_user($user_id)
+deletes user. It is not recomended !!!. I recommend to use ban_user function
+
+### check_email($email)
+if email is available, returns true
+
+### remind_password($email)
+send a vertification code to given email if user exists
+
+### reset_password($user_id, $ver_code)
+resets password and sends a random password user's email
+
+### update_activity($user_id = FALSE)
+Updates the user's last activity time. 
+
+
