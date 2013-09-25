@@ -24,3 +24,18 @@ adds member to a group. group_par can be group id or group name
 ### fire_member($user_id, $group_par)
 get given user out of given group.
 
+### is_member($group_par)
+returns true if current user member of given group, orherwise false
+
+### is_admin()
+returns true if current user is admin  
+Remember! you can change admin's group from Aauth config file
+
+### list_groups()
+returns list of groups as an object
+
+### get_group_name($group_id)
+returns name of a group
+
+### get_group_id($group_par)
+returns id of group by taking group_par(id or name of group) 
