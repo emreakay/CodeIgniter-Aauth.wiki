@@ -1,4 +1,5 @@
-Functions and explanations below
+Aauth User functions.
+
 ### login($email, $pass, $remember = FALSE)
 Logs user into system, if remember is optional. if you set remember as TRUE, it will remember as specified time, unless it will remember just CodeIgniter's session time.
 
@@ -28,7 +29,7 @@ $this->aauth->is_loggedin()
 ```
 
 ### control($perm_par = false)
-It is a special function which control if a current user has permission (You must see Permissions)for given permission rule to see page.
+It is a special function which control if a current user has permission (You must see [Permissions](https://github.com/emreakay/CodeIgniter-Aauth/wiki/4%29-permissions-and-access-control))for given permission rule to see page.
 $perm_parm can be id or name of rule.
 If user doesn't have permission, it stops the execution and shows a message (can be changed from config file)
 If user has permission, it updates user's last activity date-time
@@ -88,6 +89,11 @@ send a vertification code to given email if user exists
 resets password and sends a random password user's email
 
 ### update_activity($user_id = FALSE)
-Updates the user's last activity time. 
+Updates the user's last activity time. Remember! control function also do this job.
 
+### update_last_login($user_id = FALSE)
+Updates last login time. Remember! login function also do it.
 
+### get_user($user_id = FALSE)
+returns user information as an array
+you can also use sessions
