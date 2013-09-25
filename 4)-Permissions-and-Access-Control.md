@@ -30,18 +30,33 @@ to control 'bla' permission
 $this->aauth->control('bla')
 ```
 
+
+
 ### is_allowed($perm_par, $group_par=false)
 checks if a group has permissions for given permition rule  
 if group_par is empty function checks all groups of current user if one of them has permission, it returns true
 admin authorized for anything
 
+to check if current user has permission for 'new_message'.  
+This will checks all groups of current user and if at least one of group has permission, it will return true.
+```php
+$this->aauth->is_allowed('new_message')
+```
+
+to check if 'mod' has permission for 'new_message'
+```php
+$this->aauth->is_allowed('new_message', 'mod')
+```
+to check if not logged users has permissions for rule with id=4
+```php
+$this->aauth->is_allowed(4, 'public')
+```
+
+to check if group with id=3 has permissions for rule with id=2
+```php
+$this->aauth->is_allowed(2,3)
+```
+
 ### allow($group_par, $perm_par)
 allow a group (members of a group) to access given permission rule. group_par and perm_par can be id or name.  
-to check 'mod' has permission to 'new_message'
-```php
-$this->aauth->allow('mod', 'new_message')
-```
-to check not logged users has permissions to rule with id=4
-```php
-$this->aauth->allow('public', 4)
-```
+
