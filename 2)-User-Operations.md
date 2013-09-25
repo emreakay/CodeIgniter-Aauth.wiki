@@ -60,4 +60,11 @@ You can also crate a link to verify user. Look Aauth config file.
 ### verify_user($user_id, $ver_code)
 verifies user
 
-###
+### reset_login_attempts($user_id)
+Limits login attempt. People can do 10 login attempts per minute by default.  
+it can be changed from config file by changing``
+'try' => 10,
+`` line
+
+You can also deactivate this by changing that line to true
+``'dos_protection' => true,`` 
