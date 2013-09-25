@@ -76,6 +76,9 @@ bans user
 ### unlock_user($user_id)
 unlock the banned user
 
+### is_banned($user_id)
+returns true if user is banned, false otherwise
+
 ### delete_user($user_id)
 deletes user. It is not recomended !!!. I recommend to use ban_user function
 
@@ -95,5 +98,12 @@ Updates the user's last activity time. Remember! control function also do this j
 Updates last login time. Remember! login function also do it.
 
 ### get_user($user_id = FALSE)
-returns user information as an array
+returns user information as an objcet
 you can also use sessions
+
+### get_user_id($email=false)
+returns user_id, if email parameter not given, it will return current logged in user's id.
+
+### get_user_groups($user_id = false)
+returns joined groups of given user as an object
+
