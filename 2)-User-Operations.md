@@ -16,6 +16,10 @@ Clears all sessions of current user
 ```php
 $this->aauth->logout()
 ```
+### list_users($group_par = FALSE, $limit = FALSE, $offset = FALSE, $include_banneds = FALSE)
+returns list of users as an object  
+if group_par(group_id or group_name) is given it will olso include groups of users to result  
+You should also check [Group Operations](https://github.com/emreakay/CodeIgniter-Aauth/wiki/3%29-Group-Operations)
 
 ### login_fast($user_id)
 logins by using only user_id 
@@ -97,6 +101,9 @@ Updates the user's last activity time. Remember! control function also do this j
 ### update_last_login($user_id = FALSE)
 Updates last login time. Remember! login function also do it.
 
+### update_remember($user_id, $expression=null, $expire=null)
+updates the remember time for a user, login function also use this. You don't need to use this. 
+
 ### get_user($user_id = FALSE)
 returns user information as an objcet
 you can also use sessions
@@ -105,5 +112,9 @@ you can also use sessions
 returns user_id, if email parameter not given, it will return current logged in user's id.
 
 ### get_user_groups($user_id = false)
-returns joined groups of given user as an object
+returns joined groups of given user as an object  
+You should also check [Group Operations](https://github.com/emreakay/CodeIgniter-Aauth/wiki/3%29-Group-Operations)
+
+
+
 
