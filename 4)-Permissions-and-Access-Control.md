@@ -60,3 +60,23 @@ $this->aauth->is_allowed(2,3)
 ### allow($group_par, $perm_par)
 allow a group (members of a group) to access given permission rule. group_par and perm_par can be id or name.  
 
+to give permission to public for 'comment'
+```php
+$this->aauth->allow('comment', 'public')
+```
+
+to give mods the permsiison with id=3
+```php
+$this->aauth->allow(3, 'mod')
+```
+
+### deny($group_par, $perm_par)
+denying in Aauth means not having permissions. Users are denied as long as permission is not given  
+
+to not give permission (to deny) to public for 'comment'
+```php
+$this->aauth->deny('comment', 'public')
+```
+
+### list_perms()
+Returns an object consist of list of permissions
