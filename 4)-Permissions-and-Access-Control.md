@@ -1,4 +1,3 @@
-
 ### control($perm_par = false)
 It is a special function which control if a current user has permission (described below) for given permisiion rule to see page.
 $perm_parm can be id or name of rule.
