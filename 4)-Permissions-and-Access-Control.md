@@ -73,7 +73,7 @@ $this->aauth->allow(3, 'mod')
 ### deny($group_par, $perm_par)
 denying in Aauth means not having permissions. Users are denied as long as permission is not given  
 
-to not give permission (to deny) to public for 'comment'
+to take back permission (to deny) from public for 'comment'
 ```php
 $this->aauth->deny('comment', 'public')
 ```
