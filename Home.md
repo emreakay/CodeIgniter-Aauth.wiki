@@ -1,1 +1,0 @@
-Welcome to the CodeIgniter-Aauth wiki!
