@@ -45,9 +45,19 @@ checks if user logged in, returns true or false
 $this->aauth->is_loggedin()
 ```
 ### create_user($email, $pass, $name='') 
-creates user, it also send vertificaton e-mail if verification is set as true from Aauth config file.
+creates user, it also send vertificaton e-mail if verification is set as true from Aauth config file. (Default is false)
 ```php
 $this->aauth->create_user('user@example.com', 'example_pass', 'Optional Name')
 ```
 
-Document will continue when i find time to write it :)
+### update_user($user_id, $email = FALSE, $pass = FALSE, $name = FALSE)
+Updtates user bu using user_id
+
+### send_verification($user_id)
+send verification to user's email (Remember, create_user also sends verification using this function)  
+You can also crate a link to verify user. Look Aauth config file.
+
+### verify_user($user_id, $ver_code)
+verifies user
+
+###
