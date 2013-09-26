@@ -80,3 +80,6 @@ $this->aauth->deny('comment', 'public')
 
 ### list_perms()
 Returns an object consist of list of permissions
+
+### get_perm_id($perm_par)
+returns permission id
