@@ -18,9 +18,101 @@ You can also make some changes on
 
 ***
 
-## Usage ##
+## Loading ##
 Before you stary using Aauth, you first initilize it automaticly by using autoload or manually.
 
 ```php
 $this->load->library("Aauth");
 ```
+
+## Example Controller ##
+In this example we are loading Aauth from constructer, but it is better to load automatically.  
+Here is simple controller.
+
+```php
+class Example extends CI_Controller {
+
+    public function __construct() {
+        parent::__construct();
+        // Your own constructor code
+        $this->load->library("Aauth");
+    }
+}
+```
+
+Lets create a function to login. (See )
+```php
+    public function login() {
+
+        if ($this->aauth->login('admin@admin.com', 'password', true)){
+             echo 'OK. You are logged in';
+        }
+            
+    }
+```
+
+Lets create another function to allow a group for example public to access to read comments and allow mods to delete comments (see)
+```php
+    public function allow() {
+
+        $this->aauth->allow('public', 'read_comment',)
+        $this->aauth->allow('mods', 'delete_comment',)
+             
+        }
+```
+
+Lets check is user logged in or not
+```php
+    public function is_loggedin() {
+
+        if ( $this->aauth->is_loggedin() ){
+             echo 'OK. You are logged in';
+        } else {
+             echo 'you must login';
+        }            
+    }
+```
+
+
+Ok thats it.  
+Controller
+```php
+class Example extends CI_Controller {
+
+    public function __construct() {
+        parent::__construct();
+        // Your own constructor code
+        $this->load->library("Aauth");
+    }
+
+    public function login() {
+
+        if ($this->aauth->login('admin@admin.com', 'password', true)){
+             echo 'OK. You are logged in';
+        }
+            
+    }
+
+    public function allow() {
+
+        $this->aauth->allow('public', 'read_comment',)
+        $this->aauth->allow('mods', 'delete_comment',)
+             
+        }
+
+    public function is_loggedin() {
+
+        if ( $this->aauth->is_loggedin() ){
+             echo 'OK. You are logged in';
+        } else {
+             echo 'you must login';
+        }            
+    }
+
+}
+
+```
+
+
+
+
