@@ -19,4 +19,12 @@ $this->aauth->create_user('john@john.com','johnspass','John Button')
 ```  
 thats it. now we have two users.
 
-grup
+Lets Create two group president and commons :)
+```php
+$this->aauth->create_group('president');
+$this->aauth->create_user('commons');
+```  
+ok now we have two groups.
+
+Lets create a permission 'incrase_tax'
+
