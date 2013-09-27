@@ -13,6 +13,7 @@ $this->load->library("Aauth");
 thats OK.  
 
 Now we will create 2 new users, Ali and John 
+
 ```php
 $this->aauth->create_user('ali@ali.com','alispass','Ali Akay')
 $this->aauth->create_user('john@john.com','johnspass','John Button')
