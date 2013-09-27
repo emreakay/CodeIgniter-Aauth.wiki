@@ -37,6 +37,49 @@ ok lets give proper access with _alow()_ function
 ```php
 $this->aauth->allow('governors','increase_tax');
 $this->aauth->allow('commons','change_government');
+
+
+$this->aauth->allow('commons','increase_tax');
 ``` 
 
+Ops wait a minute.  commons cannot 'increase_tax'. we need to fix it, we will use deny() to take back permission.
+```php
+$this->aauth->deny('commons','increase_tax');
+``` 
+
+Ok now lets check if commons can 'increase_tax'
+```php
+if($this->aauth->is_allowed('commons','increase_tax')){
+    // i dont think so
+} else {
+   // do sth in the middle
+}
+
+``` 
+
+i think 'increse_tax' must have never been created. delete it
+```php
+$this->aauth->delete_perm('increase_tax')
+``` 
+now better.  
+  
+So what about public people? (public means not logged users). can public people travel? Lets assume we have permiisions namely 'travel'
+```php
+$this->aauth->allow('public','travel');
+```
+  
+So Admin? what can he do? He can access everthing, You dont need to give permiision ( allow() ) him, he already has.  
+  
+  
+ok lets lokk at private messages. John (his id=3) will send pm to Ali(id=4)
+```php
+$this->aauth->send_pm(3,4,'Hi bro. i need you',' can you gimme your credit card?')
+``` 
+  
+sorry John you will be banned :(
+
+```php
+$this->aauth->ban_user(3);
+``` 
+ 
 
