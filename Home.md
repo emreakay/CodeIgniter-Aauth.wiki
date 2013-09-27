@@ -92,7 +92,9 @@ sorry John you will be banned :(
 ```php
 $this->aauth->ban_user(3);
 ``` 
-
-
  
+Quick Start is done but thats not the end  
+Take a look [detailed Documentation from wiki](https://github.com/emreakay/CodeIgniter-Aauth/wiki/_pages)   
 
+Dont forget to watch Aauth.  
+You can also contribute and help me :)
