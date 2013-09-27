@@ -51,6 +51,19 @@ Lets create a function to login. ( See [User Operations](https://github.com/emre
     }
 ```
 
+function for creating new user (sign up)
+```php
+    public function create_user() {
+
+        if ( $this->aauth->create_user('ali@ali.com','pasword','Mr Ali') ){
+             echo 'OK. Succesful register';
+        } else {
+            echo 'Please fix the issues below';
+            echo $this->aauth->create_user->get_errors();
+        }            
+    }
+```
+
 Lets create another function to allow a group for example public to access to read comments and allow mods to delete comments ( See [Permissions and Access Control](https://github.com/emreakay/CodeIgniter-Aauth/wiki/4%29-Permissions-and-Access-Control) for more details )
 ```php
     public function allow() {
@@ -75,7 +88,9 @@ Lets check is user logged in or not
 
 
 Ok thats it.  
-Controller
+
+***
+
 ```php
 class Example extends CI_Controller {
 
@@ -91,6 +106,16 @@ class Example extends CI_Controller {
              echo 'OK. You are logged in';
         }
             
+    }
+
+    public function create_user() {
+
+        if ( $this->aauth->create_user('ali@ali.com','pasword','Mr Ali') ){
+             echo 'OK. Succesful register';
+        } else {
+            echo 'Please fix the issues below';
+            echo $this->aauth->create_user->get_errors();
+        }            
     }
 
     public function allow() {
