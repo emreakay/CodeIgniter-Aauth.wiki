@@ -19,12 +19,24 @@ $this->aauth->create_user('john@john.com','johnspass','John Button')
 ```  
 thats it. now we have two users.
 
-Lets Create two group president and commons :)
+Lets Create two group governors and commons :)
 ```php
-$this->aauth->create_group('president');
+$this->aauth->create_group('governors');
 $this->aauth->create_user('commons');
 ```  
 ok now we have two groups.
 
-Lets create a permission 'incrase_tax'
+Lets create a permissions 'incrase_tax' and 'change_government' 
+```php
+$this->aauth->create_perm('increase_tax');
+$this->aauth->create_perm('change_government');
+```  
+
+Ok, now lets give accesses. logically 'governors' will have 'increase_tax' permission and 'commons' will have 'change_government' access.  
+ok lets give proper access with _alow()_ function
+```php
+$this->aauth->allow('governors','increase_tax');
+$this->aauth->allow('commons','change_government');
+``` 
+
 
