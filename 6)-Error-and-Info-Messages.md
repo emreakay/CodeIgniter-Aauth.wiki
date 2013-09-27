@@ -7,7 +7,7 @@ The most useful case is logining and registering. If user is entered wrong infor
 
 You can change error messages from Aauth Config file. 
 
-> Errors are flash data (look Codeigniter sessions) so it is available just once.
+> Errors are flash data (look Codeigniter sessions). It is only available until next server request.
 
 There is also another option for warnings 
 
