@@ -18,7 +18,7 @@ Permission Management (creating,deleting permissons, allow, deny groups, public 
 * Langugage and config file support
 * Flexible
 
-### What is new in Verison 2
+### What is new in Version 2
 ***
 * User Permissions
 * User and System Variables
@@ -26,7 +26,9 @@ Permission Management (creating,deleting permissons, allow, deny groups, public 
 * Some functions has changed
 * Some bugs fixed
 
-_if you were using Version 1 before, take a look at Migration Page from here._
+### Migration
+***
+* if you have been using Version 1 before, take a look at Migration Page from here.
 
 ### Quick Start 
 ***
@@ -50,10 +52,15 @@ thats it. now we have two users.
 Lets Create two group governors and commons :)
 ```php
 $this->aauth->create_group('governors');
-$this->aauth->create_user('commons');
+$this->aauth->create_group('commons');
 ```  
 
-ok now we have two groups.
+Then, Lets Create a User with power whic is Obama (having id=12)
+```php
+$this->aauth->create_user('obama@usa.gov', 'pass-cia-fbi', 'Barrack Obama');
+```  
+
+ok now we have two groups and one user.
 
 Lets create a permissions 'incrase_tax' and 'change_government' 
 
@@ -63,11 +70,11 @@ $this->aauth->create_perm('change_government');
 ```  
 
 Ok, now lets give accesses. logically 'governors' will have 'increase_tax' permission and 'commons' will have 'change_government' access.  
-ok lets give proper access with _alow()_ function
+ok lets give proper access with _alow_group()_ function
 
 ```php
-$this->aauth->allow('governors','increase_tax');
-$this->aauth->allow('commons','change_government');
+$this->aauth->allow_group('governors','increase_tax');
+$this->aauth->allow_group('commons','change_government');
   
   
 $this->aauth->allow_group('commons','increase_tax');
@@ -79,18 +86,35 @@ Ops wait a minute.  commons cannot 'increase_tax'. we need to fix it, we will us
 $this->aauth->deny('commons','increase_tax');
 ``` 
 
+Obama also can increse tax ha?
+
+```php
+$this->aauth->allow_user(15,'increase_tax');
+``` 
+
 
 Ok now lets check if commons can 'increase_tax'
 
 ```php
-if($this->aauth->is_allowed('commons','increase_tax')){
+if($this->aauth->is_group_allowed('commons','increase_tax')){
     // i dont think so
 } else {
    // do sth in the middle
 }
 ``` 
 
-i think 'increse_tax' must have never been created. delete it
+Can Obama increase_tax ? Let's check it.
+
+```php
+if($this->aauth->is_allowed(15,'increase_tax')){
+    // i guess so
+} else {
+   // piece of code
+}
+``` 
+
+
+i think 'increse_tax' must have never been created. just delete it
 
 ```php
 $this->aauth->delete_perm('increase_tax');
@@ -100,13 +124,13 @@ now better.
 So what about public people? (public means not logged users). can public people travel? Lets assume we have permissions namely 'travel' , of course.
 
 
-> $this->aauth->allow('public','travel')
+> $this->aauth->allow_group('public','travel')
 
   
-So Admin? what can he do? He can access everthing, You dont need to give permiision ( allow() ) him, he already has.  
+So Admin? what can he do? He can access everthing, You dont need to give permiision ( using allow_group() or allow_user() ) him, he already has.  
   
   
-ok lets lokk at private messages. John (his id=3) will send pm to Ali(id=4)
+ok lets look at private messages. John (his id=3) will send pm to Ali(id=4)
 
 ```php
 $this->aauth->send_pm(3,4,'Hi bro. i need you',' can you gimme your credit card?')
