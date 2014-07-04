@@ -77,8 +77,8 @@ You can also deactivate this by changing that line to true
 ### ban_user($user_id)
 bans user
 
-### unlock_user($user_id)
-unlock the banned user
+### unban_user($user_id)
+unban the banned user
 
 ### is_banned($user_id)
 returns true if user is banned, false otherwise
