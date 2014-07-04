@@ -9,6 +9,10 @@ After Quick Start, Take a look [detailed Documentation from wiki](https://github
 * Group Operations (Creaing, deleting groups, membership management)
 * Admin and Public Group support (Public permissions)
 Permission Management (creating,deleting permissons, allow, deny groups, public permissions, permission checking)
+* Group Permissions 
+* User Permissions (new)
+* User and System Variables (new)
+* Login Ddos Protection (new)
 * Private Messages (pm between users)
 * Error Mesages and Validations
 * Langugage and config file support
