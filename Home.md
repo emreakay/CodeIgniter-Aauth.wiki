@@ -89,7 +89,7 @@ $this->aauth->deny('commons','increase_tax');
 Obama also can increse tax ha?
 
 ```php
-$this->aauth->allow_user(15,'increase_tax');
+$this->aauth->allow_user(12,'increase_tax');
 ``` 
 
 
