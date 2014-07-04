@@ -115,6 +115,7 @@ returns user_id, if email parameter not given, it will return current logged in 
 returns joined groups of given user as an object  
 You should also check [Group Operations](https://github.com/emreakay/CodeIgniter-Aauth/wiki/3%29-Group-Operations)
 
-
+### hash_password($pass, $userid)
+Hash the password for storage in the database
 
 
