@@ -71,25 +71,41 @@ to check if group with id=3 has permissions for rule with id=2
 $this->aauth->is_group_allowed(2,3)
 ```
 
-### allow($group_par, $perm_par)
+### allow_user($user_id, $perm_par)
+allow just a user to access given permission rule. perm_par can be id or permission name.  
+
+to give permission to user with id 33 for 'comment'
+```php
+$this->aauth->allow_user(33, 'public');
+```
+or with permission id (23)
+```php
+$this->aauth->allow_user(33, 23);
+```
+
+### deny_user($user_id, $perm_par)
+Remove user from permission
+
+
+### allow_group($group_par, $perm_par)
 allow a group (members of a group) to access given permission rule. group_par and perm_par can be id or name.  
 
 to give permission to public for 'comment'
 ```php
-$this->aauth->allow('comment', 'public')
+$this->aauth->allow_group('comment', 'public')
 ```
 
 to give mods the permsiison with id=3
 ```php
-$this->aauth->allow(3, 'mod')
+$this->aauth->allow_group(3, 'mod')
 ```
 
-### deny($group_par, $perm_par)
+### deny_group($group_par, $perm_par)
 denying in Aauth means not having permissions. Users are denied as long as permission is not given  
 
 to take back permission (to deny) from public for 'comment'
 ```php
-$this->aauth->deny('comment', 'public')
+$this->aauth->deny_group('comment', 'public')
 ```
 
 ### list_perms()
