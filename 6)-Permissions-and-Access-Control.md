@@ -38,6 +38,13 @@ $this->aauth->control('bla')
 ### is_allowed($perm_par, $user_id=false)
 Check if user allowed to do specified action, admin always allowed.
 First checks user permissions then check group permissions
+if $user_id is not given, it checks the loggedin user.
+
+Example to check a user with id 33 has permission to print_report or not
+returns true or false
+```php
+$this->aauth->is_allowed(33,"print_report");
+```
 
 ### is_group_allowed($perm_par, $group_par=false)
 checks if a group has permissions for given permition rule  
@@ -47,21 +54,21 @@ admin authorized for anything
 to check if current user has permission for 'new_message'.  
 This will checks all groups of current user and if at least one of group has permission, it will return true.
 ```php
-$this->aauth->is_allowed('new_message')
+$this->aauth->is_group_allowed('new_message')
 ```
 
 to check if 'mod' has permission for 'new_message'
 ```php
-$this->aauth->is_allowed('new_message', 'mod')
+$this->aauth->is_group_allowed('new_message', 'mod')
 ```
 to check if not logged users has permissions for rule with id=4
 ```php
-$this->aauth->is_allowed(4, 'public')
+$this->aauth->is_group_allowed(4, 'public')
 ```
 
 to check if group with id=3 has permissions for rule with id=2
 ```php
-$this->aauth->is_allowed(2,3)
+$this->aauth->is_group_allowed(2,3)
 ```
 
 ### allow($group_par, $perm_par)
