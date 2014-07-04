@@ -129,7 +129,25 @@ $this->aauth->allow_group('public','travel');
   
 So Admin? what can he do? He can access everthing, You dont need to give permiision ( using allow_group() or allow_user() ) him, he already has.  
   
-  
+What about User Variables?
+for every individual user, variables can be defined as key-value.
+
+this is a simple example to set a variable.
+```php
+$this->aauth->set_user_var("key","value");
+``` 
+
+to get the variable
+```php
+$this->aauth->set_user_var("key");
+``` 
+
+Aauth also permits you to define System Variables which can be accesed by every user in the system.
+```php
+$this->aauth->set_system_var("key","Value");
+$this->aauth->set_system_var("key");
+``` 
+
 ok lets look at private messages. John (his id=3) will send pm to Ali(id=4)
 
 ```php
