@@ -20,8 +20,8 @@ $this->aauth->error('Please fill the form');
 ### get_errors_array()
 returns all errors as an array
 
-### get_errors($divider = '\<br />')
-it returns the string which error messages divided with a divider ( default divider is new line char )
+### print_errors($divider = '\<br />')
+it prints the string which error messages divided with a divider ( default divider is new line char )
 
 infos are same with errors, but it is user for trivial warnigns for instance, in check_email() function if email is taken, it will create an info.
 
