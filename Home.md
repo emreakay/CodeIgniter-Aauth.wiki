@@ -26,7 +26,7 @@ Permission Management (creating,deleting permissons, allow, deny groups, public 
 * Some functions has changed
 * Some bugs fixed
 
-if you were using Version 1 before, take a look at Migration Page.
+# if you were using Version 1 before, take a look at Migration Page from here.
 
 ### Quick Start 
 ***
