@@ -121,11 +121,11 @@ $this->aauth->delete_perm('increase_tax');
 ``` 
 now better.  
   
-So what about public people? (public means not logged users). can public people travel? Lets assume we have permissions namely 'travel' , of course.
+So what about public people? (public means not logged users). Can public people travel? Lets assume we have permissions namely 'travel' , of course.
 
-
-> $this->aauth->allow_group('public','travel');
-
+```php
+$this->aauth->allow_group('public','travel');
+``` 
   
 So Admin? what can he do? He can access everthing, You dont need to give permiision ( using allow_group() or allow_user() ) him, he already has.  
   
