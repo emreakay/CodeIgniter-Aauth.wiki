@@ -1,6 +1,11 @@
-Permissions is the most important Aauth.  
-In Aauth you can set permissions of a group. You cannot give access to a user directly. If you want to give an access to a user, you can give permissions to his/her group, or you must create a group, and add user to this newly created group and then give permissions to group.  
-In Aauth if user is not 
+Permissions is the most important part of Aauth.  
+In Aauth you can set permissions of a group or a specified user(new feature in V2).
+
+_Permission mechanizm works like Linux systems._
+
+1. Aauth firstly checks if user has permission 
+2. if user doesn't have permission, then checks user's all groups 
+
 
 ### create_perm($perm_name, $definition='')
 creates new permission rule and returns new permissions id
@@ -18,7 +23,7 @@ If user doesn't have permission, it stops the execution of script and shows a me
 If user has permission, it updates user's last activity date-time
 if perm_par is not given just control user logged in or not and returns true/false
 
-i recommend you to use this function inside every conrtollers' constructer.
+i recommend you to use this function inside every contollers' constructer.
 
 For example to control access of a user for permission rule with id 5
 ```php
@@ -30,9 +35,11 @@ to control 'bla' permission
 $this->aauth->control('bla')
 ```
 
+### is_allowed($perm_par, $user_id=false)
+Check if user allowed to do specified action, admin always allowed.
+First checks user permissions then check group permissions
 
-
-### is_allowed($perm_par, $group_par=false)
+### is_group_allowed($perm_par, $group_par=false)
 checks if a group has permissions for given permition rule  
 if group_par is empty function checks all groups of current user if one of them has permission, it returns true
 admin authorized for anything
