@@ -137,6 +137,11 @@ this is a simple example to set a variable.
 $this->aauth->set_user_var("key","value");
 ``` 
 
+For example if you want to keep users phones
+```php
+$this->aauth->set_user_var("phone","0216 313 23 33");
+``` 
+
 to get the variable
 ```php
 $this->aauth->set_user_var("key");
