@@ -6,7 +6,7 @@
 
 **Import sql file from**
 
-> _sql/aauth.sql_
+> _sql/aauth_v2.sql_
 
 ## Configuration ##
 
