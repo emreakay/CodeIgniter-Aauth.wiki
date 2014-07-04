@@ -18,6 +18,16 @@ Permission Management (creating,deleting permissons, allow, deny groups, public 
 * Langugage and config file support
 * Flexible
 
+### What is new in Verison 2
+***
+* User Permissions
+* User and System Variables
+* Login Ddos Protection
+* Some functions has changed
+* Some bugs fixed
+
+if you were using Version 1 before, take a look at Migration Page.
+
 ### Quick Start 
 ***
 Let's start :)  
@@ -60,7 +70,7 @@ $this->aauth->allow('governors','increase_tax');
 $this->aauth->allow('commons','change_government');
   
   
-$this->aauth->allow('commons','increase_tax');
+$this->aauth->allow_group('commons','increase_tax');
 ``` 
 
 Ops wait a minute.  commons cannot 'increase_tax'. we need to fix it, we will use deny() to take back permission.
