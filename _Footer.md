@@ -1,1 +1,1 @@
-_AAuth V2 Wiki_ created by [emreakay.com](http://emreakay.com)
+_Aauth V2 Wiki_ created by [emreakay.com](http://emreakay.com)
