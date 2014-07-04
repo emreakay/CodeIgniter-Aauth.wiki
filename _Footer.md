@@ -1,1 +1,1 @@
-foot
+_AAuth V2 Wiki_ created by [emreakay.com](http://emreakay.com)
