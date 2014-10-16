@@ -59,7 +59,7 @@ function for creating new user (sign up)
              echo 'OK. Succesful register';
         } else {
             echo 'Please fix the issues below';
-            echo $this->aauth->create_user->get_errors();
+            echo $this->aauth->print_errors();
         }            
     }
 ```
