@@ -18,7 +18,7 @@ $this->aauth->logout()
 ```
 ### list_users($group_par = FALSE, $limit = FALSE, $offset = FALSE, $include_banneds = FALSE)
 returns list of users as an object  
-if group_par(group_id or group_name) is given it will olso include groups of users to result  
+if group_par(group_id or group_name) is given it will also include groups of users to result  
 You should also check [Group Operations](https://github.com/emreakay/CodeIgniter-Aauth/wiki/3%29-Group-Operations)
 
 ### login_fast($user_id)
@@ -39,7 +39,7 @@ If user doesn't have permission, it stops the execution and shows a message (can
 If user has permission, it updates user's last activity date-time
 if perm_par is not given just control user logged in or not
 
-i recommend you to use this function inside every conrtollers' constructer.
+I recommend you to use this function inside every controller's constructor.
 
 to control access of a user for permission rule with id 5
 ```php
@@ -52,13 +52,13 @@ $this->aauth->control('bla')
 ```
 
 ### create_user($email, $pass, $name='') 
-creates user, it also send vertificaton e-mail if verification is set as true from Aauth config file. (Default is false)
+creates user, it also sends a verification e-mail if verification is set as true from Aauth config file. (Default is false)
 ```php
 $this->aauth->create_user('user@example.com', 'example_pass', 'Optional Name')
 ```
 
 ### update_user($user_id, $email = FALSE, $pass = FALSE, $name = FALSE)
-Updtates user bu using user_id
+Updates user by using user_id
 
 ### send_verification($user_id)
 send verification to user's email (Remember, create_user also sends verification using this function)  
@@ -84,13 +84,13 @@ unban the banned user
 returns true if user is banned, false otherwise
 
 ### delete_user($user_id)
-deletes user. It is not recomended !!!. I recommend to use ban_user function
+deletes user. It is not recommended !!!. I recommend to use ban_user function
 
 ### check_email($email)
 if email is available, returns true
 
 ### remind_password($email)
-send a vertification code to given email if user exists
+send a verification code to given email if user exists
 
 ### reset_password($user_id, $ver_code)
 resets password and sends a random password user's email
@@ -105,7 +105,7 @@ Updates last login time. Remember! login function also do it.
 updates the remember time for a user, login function also use this. You don't need to use this. 
 
 ### get_user($user_id = FALSE)
-returns user information as an objcet
+returns user information as an object
 you can also use sessions
 
 ### get_user_id($email=false)
