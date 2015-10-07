@@ -9,8 +9,8 @@ Admin has all rights
 
 lets look at functions  
 
-### create_group($group_name)  
-creates a group and returns new group id.
+### create_group($group_name, $definition='')  
+creates a group with the given group name and an optional description and returns the new group id.
 
 ### update_group($group_id, $group_name)
 updates group using group_id
