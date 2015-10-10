@@ -10,7 +10,7 @@ _Permission mechanizm works like Linux systems._
 ### create_perm($perm_name, $definition='')
 creates new permission rule and returns new permissions id
 
-### get_perm_id($perm_par)
+### get_perm_id($perm_name)
 returns Permission id or NULL if perm does not exist
 
 ### update_perm($perm_id, $perm_name, $definition=false)
