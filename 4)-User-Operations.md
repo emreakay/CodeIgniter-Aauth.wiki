@@ -86,7 +86,7 @@ returns true if user is banned, false otherwise
 ### delete_user($user_id)
 deletes user. It is not recommended !!!. I recommend to use ban_user function
 
-### check_email($email)
+### user_exist_by_email($email)
 if email is available, returns true
 
 ### remind_password($email)
