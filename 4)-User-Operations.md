@@ -87,7 +87,10 @@ returns true if user is banned, false otherwise
 deletes user. It is not recommended !!!. I recommend to use ban_user function
 
 ### user_exist_by_email($email)
-if email is available, returns true
+if email is already in DB, returns true
+
+### user_exist_by_name($name)
+if name is already in DB, returns true
 
 ### remind_password($email)
 send a verification code to given email if user exists
