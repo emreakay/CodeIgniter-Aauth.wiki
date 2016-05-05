@@ -23,8 +23,8 @@ returns all errors as an array
 ### print_errors($divider = '\<br />')
 it prints the string which error messages divided with a divider ( default divider is new line char )
 
-infos are same with errors, but it is user for trivial warnigns for instance, in check_email() function if email is taken, it will create an info.
+infos are same with errors, but it is user for trivial warnings for instance, in check_email() function if email is taken, it will create an info.
 
-### error($message)
+### info($message)
 ### get_infos_array()
 ### get_infos($divider = '\<br />')
