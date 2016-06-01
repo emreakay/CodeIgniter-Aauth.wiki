@@ -1,6 +1,6 @@
 Aauth User functions.
 
-### login($email, $pass, $remember = FALSE)
+### login($identifier, $pass, $remember = FALSE, $totp_code = NULL)
 Logs user into system, if remember is optional. if you set remember as TRUE, it will remember as specified time, unless it will remember just CodeIgniter's session time.
 
 ```php
@@ -51,13 +51,13 @@ to control 'bla' permission
 $this->aauth->control('bla')
 ```
 
-### create_user($email, $pass, $name='') 
+### create_user($email, $pass, $username='') 
 creates user, it also sends a verification e-mail if verification is set as true from Aauth config file. (Default is false)
 ```php
-$this->aauth->create_user('user@example.com', 'example_pass', 'Optional Name')
+$this->aauth->create_user('user@example.com', 'example_pass', 'OptionalUserName')
 ```
 
-### update_user($user_id, $email = FALSE, $pass = FALSE, $name = FALSE)
+### update_user($user_id, $email = FALSE, $pass = FALSE, $username = FALSE)
 Updates user by using user_id
 
 ### send_verification($user_id)
@@ -88,6 +88,9 @@ deletes user. It is not recommended !!!. I recommend to use ban_user function
 
 ### user_exist_by_email($email)
 if email is already in DB, returns true
+
+### user_exist_by_username($username)
+if name is already in DB, returns true
 
 ### user_exist_by_name($name)
 if name is already in DB, returns true
