@@ -55,7 +55,7 @@ function for creating new user (sign up)
 ```php
     public function create_user() {
 
-        if ( $this->aauth->create_user('ali@ali.com','pasword','Mr Ali') ){
+        if ( $this->aauth->create_user('ali@ali.com','pasword','MrAli') ){
              echo 'OK. Succesful register';
         } else {
             echo 'Please fix the issues below';
