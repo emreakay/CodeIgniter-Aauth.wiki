@@ -98,7 +98,7 @@ if name is already in DB, returns true
 ### remind_password($email)
 send a verification code to given email if user exists
 
-### reset_password($user_id, $ver_code)
+### reset_password($ver_code)
 resets password and sends a random password user's email
 
 ### update_activity($user_id = FALSE)
