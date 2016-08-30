@@ -52,7 +52,7 @@ $this->aauth->control('bla')
 ```
 
 ### create_user($email, $pass, $username='') 
-creates user, it also sends a verification e-mail if verification is set as true from Aauth config file. (Default is false)
+creates user, it also return created user id and sends a verification e-mail if verification is set as true from Aauth config file. (Default is false)
 ```php
 $this->aauth->create_user('user@example.com', 'example_pass', 'OptionalUserName')
 ```
