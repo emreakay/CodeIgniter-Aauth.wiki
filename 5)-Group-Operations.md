@@ -24,7 +24,7 @@ adds member to a group. group_par can be group id or group name
 ### remove_member($user_id, $group_par)
 get given user out of given group.
 
-### is_member($group_par)
+### is_member($group_par, $user_id=FALSE)
 returns true if current user member of given group, orherwise false
 
 ### is_admin()
