@@ -33,7 +33,7 @@ Aauth is a User Authorization Library for CodeIgniter 2.x and 3.x, which aims to
 
 ### Migration
 ***
-* If you are currently using Version 1, take a look at the [v1 to v2 migration page.](https://github.com/emreakay/CodeIgniter-Aauth/wiki/1%29-Migration-from-V1).
+* If you are currently using Version 1, take a look at the [v1 to v2 migration page.](https://github.com/AkaySoftware/CodeIgniter-Aauth/wiki/1%29-Migration-from-V1).
 
 ### Quick Start 
 ***
