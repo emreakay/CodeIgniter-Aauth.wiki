@@ -40,7 +40,7 @@ class Example extends CI_Controller {
 }
 ```
 
-Lets create a function to login. ( See [User Operations](https://github.com/emreakay/CodeIgniter-Aauth/wiki/2%29-User-Operations) for more details )
+Lets create a function to login. ( See [User Operations](https://github.com/AkaySoftware/CodeIgniter-Aauth/wiki/4)-User-Operations) for more details )
 ```php
     public function login() {
 
@@ -64,7 +64,7 @@ function for creating new user (sign up)
     }
 ```
 
-Lets create another function to allow a group for example public to access to read comments and allow mods to delete comments ( See [Permissions and Access Control](https://github.com/emreakay/CodeIgniter-Aauth/wiki/4%29-Permissions-and-Access-Control) for more details )
+Lets create another function to allow a group for example public to access to read comments and allow mods to delete comments ( See [Permissions and Access Control](https://github.com/AkaySoftware/CodeIgniter-Aauth/wiki/6)-Permissions-and-Access-Control) for more details )
 ```php
     public function allow() {
 
