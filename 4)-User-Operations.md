@@ -19,7 +19,7 @@ $this->aauth->logout()
 ### list_users($group_par = FALSE, $limit = FALSE, $offset = FALSE, $include_banneds = FALSE)
 returns list of users as an object  
 if group_par(group_id or group_name) is given it will also include groups of users to result  
-You should also check [Group Operations](https://github.com/emreakay/CodeIgniter-Aauth/wiki/3%29-Group-Operations)
+You should also check [Group Operations](https://github.com/AkaySoftware/CodeIgniter-Aauth/wiki/5%29-Group-Operations)
 
 ### login_fast($user_id)
 logins by using only user_id 
@@ -33,7 +33,7 @@ $this->aauth->is_loggedin()
 ```
 
 ### control($perm_par = false)
-It is a special function which control if a current user has permission (You must see [Permissions](https://github.com/emreakay/CodeIgniter-Aauth/wiki/4%29-permissions-and-access-control))for given permission rule to see page.
+It is a special function which control if a current user has permission (You must see [Permissions](https://github.com/AkaySoftware/CodeIgniter-Aauth/wiki/6%29-Permissions-and-Access-Control))for given permission rule to see page.
 $perm_parm can be id or name of rule.
 If user doesn't have permission, it stops the execution and shows a message (can be changed from config file)
 If user has permission, it updates user's last activity date-time
@@ -119,7 +119,7 @@ returns user_id, if email parameter not given, it will return current logged in 
 
 ### get_user_groups($user_id = false)
 returns joined groups of given user as an object  
-You should also check [Group Operations](https://github.com/emreakay/CodeIgniter-Aauth/wiki/3%29-Group-Operations)
+You should also check [Group Operations](https://github.com/AkaySoftware/CodeIgniter-Aauth/wiki/5%29-Group-Operations)
 
 ### hash_password($pass, $userid)
 Hash the password for storage in the database
