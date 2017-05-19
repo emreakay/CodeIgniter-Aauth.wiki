@@ -148,12 +148,12 @@ What about the Admin users? The `Admin` user and any member of the `Admin` group
 For each user, variables can be defined as individual key/value pairs.
 
 ```php
-$this->aauth->set_user_var("key","value");
+$this->aauth->set_user_var("key","value", "$user");
 ``` 
 
 For example, if you want to store a user's phone number.
 ```php
-$this->aauth->set_user_var("phone","1-507-555-1234");
+$this->aauth->set_user_var("phone","1-507-555-1234", $user);
 ``` 
 
 To retreive value you will use `get_user_var()`:
