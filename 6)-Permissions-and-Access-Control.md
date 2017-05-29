@@ -95,12 +95,12 @@ allow a group (members of a group) to access given permission rule. group_par an
 
 to give permission to public for 'comment'
 ```php
-$this->aauth->allow_group('comment', 'public')
+$this->aauth->allow_group('public', 'comment')
 ```
 
 to give mods the permsiison with id=3
 ```php
-$this->aauth->allow_group(3, 'mod')
+$this->aauth->allow_group('mod', 3)
 ```
 
 ### deny_group($group_par, $perm_par)
